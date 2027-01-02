@@ -15,8 +15,8 @@ using UnityEngine;
 namespace AutoGym;
 
 // Ported to SPT 5.0 (IL2CPP, BepInEx 6). Original SPT 4.x plugin by Sweetloldude (MIT).
-[BepInPlugin("sweet.autogym", "AutoGym", "1.0.0")]
-[BepInDependency("com.sptushonka.core")]
+[BepInPlugin("sweet.autogym", "AutoGym", "1.1.0")]
+[BepInDependency("com.sptushonka.core", "^5.0.0")]
 public sealed class Plugin : BasePlugin
 {
     internal static ManualLogSource LogSource;
